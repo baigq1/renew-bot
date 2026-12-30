@@ -2,6 +2,8 @@ name: Renew (ubuntu)
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '30 23 */2 * *'
 
 jobs:
   renew:
